@@ -7,6 +7,7 @@
     "force_update": false,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/apks/novaplaybeta.apk",
     "changelog": [
+        "AJUSTE: Se mejoró la velocidad de Conexión con la grilla de canales.",
         "AJUSTE: Se mejoró la seguridad en la app.",
         "REPARADO: Se corrigió un problema que causaba error en la asignación de numero de canales.",
         "AJUSTE: Se estableció el Motor de Compatibilidad para Android 7 al 10 - El motor Moderno desde Android 11 al Actual.",
@@ -14,5 +15,5 @@
         "REPARADO: Se corrigió un problema que causaba el cierre de sesión en ciertas ocasiones aleatorias.",
         "REPARADO: Se solucionó un problema que permitía que el zócalo y el menú de canales se sobrepongan al abrirse este último."
     ],
-    "date": "2026-11-24T20:00:45Z"
+    "date": "2026-11-28T20:27:55.919Z"
 }
