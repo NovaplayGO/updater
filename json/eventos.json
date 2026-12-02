@@ -1,17 +1,17 @@
 {
-  "texto": "Estamos con inconvenientes en canales Flow. Estamos al tanto y estamos buscando una solución",
+  "texto": "INFORMAMOS QUE ESTAMOS CON PROBLEMAS EN LOS CANALES. POR LO QUE EL SERVICIO NO ESTA DISPONIBLE AL 100%",
   "activo": true,
-  "eventoVersion": 151,
+  "eventoVersion": 152,
   "fecha": "2026-10-21",
   "fecha-hasta": "2026-12-31",
   "desde": "01:00",
   "hasta": "23:59",
   "v2": {
-    "popupVersion": 28,
-    "activado": false,
+    "popupVersion": 29,
+    "activado": true,
     "titulo": "📢 AVISO",
     "parrafos": [
-      "SE SOLUCIONO EL INCONVENIENTE DE LOS CANALES FLOW DE PARTE DEL SERVIDOR. SEGUIMOS ANALIZANDO POR SEGURIDAD."
+      "INFORMAMOS QUE ESTAMOS CON PROBLEMAS EN LOS CANALES. POR LO QUE EL SERVICIO NO ESTA DISPONIBLE AL 100%"
     ]
   },
   "mostrarEnReproductor": true
