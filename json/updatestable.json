@@ -1,17 +1,24 @@
 {
-    "version": "5.3.5",
-    "version_code": 535,
-    "min-version": "5.3.5",
-    "min-version_code": 535,
+    "version": "5.3.7",
+    "version_code": 537,
+    "min-version": "5.3.7",
+    "min-version_code": 537,
     "size": "18.9 MB",
-    "force_update": true,
+    "force_update": false,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/apks/novaplay.apk",
-    "texto": "ACTUALIZACIÓN OBLIGATORIA",
+    "texto": "ACTUALIZACION RECOMENDADA. CORRECCION DE ERRORES",
     "changelog": [
-        "Ajustes: Se realizó una actualización en los sistemas de Defensa de la App.",
-        "Ajustes: Se reparó un error de lógica con los eventos.",
-        "Ajustes: Se optimizó la conexión con el servidor nuevo.",
-        "Ajustes: Se repararon errores causados por la migración."
+        "AJUSTE: Se elimino el aviso de Dispositivo de Bajo rendimiento. Ya que se realizó varias mejoras a nivel interno de la app.",
+        "AJUSTE: Se redujo el tiempo de Aviso de vencimiento a 3 días y el tiempo de espero del aviso a 5 segundos",
+        "REPARADO: Se soluciono un problema aleatorio que causaba que cargue el sonido no asi la imagen del canal.",
+        "REPARADO: Error de Selección de Calidad en algunas canales.",
+        "AJUSTE: Se mejoró la velocidad de Conexión con la grilla de canales.",
+        "AJUSTE: Se mejoró la seguridad en la app.",
+        "REPARADO: Se corrigió un problema que causaba error en la asignación de numero de canales.",
+        "AJUSTE: Se estableció el Motor de Compatibilidad para Android 7 al 10 - El motor Moderno desde Android 11 al Actual.",
+        "AJUSTE: Se Optimizó el sistema de la app para Dispositivos de bajos recursos.",
+        "REPARADO: Se corrigió un problema que causaba el cierre de sesión en ciertas ocasiones aleatorias.",
+        "REPARADO: Se solucionó un problema que permitía que el zócalo y el menú de canales se sobrepongan al abrirse este último."
     ],
-    "date": "2026-12-03T22:17:20Z"
+    "date": "2026-12-03T22:38:45.078Z"
 }
