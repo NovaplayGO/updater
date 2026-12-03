@@ -8,11 +8,10 @@
   "hasta": "23:59",
   "v2": {
     "popupVersion": 30,
-    "activado": true,
+    "activado": false,
     "titulo": "📢 AVISO",
     "parrafos": [
-      "INFORMAMOS QUE ESTAMOS CON PROBLEMAS EN LOS CANALES. POR LO QUE EL SERVICIO NO ESTA DISPONIBLE AL 100%",
-      "Segun verificamos no afecta a Internet Personal"
+      "INFORMAMOS QUE ESTAMOS CON PROBLEMAS EN LOS CANALES. POR LO QUE EL SERVICIO NO ESTA DISPONIBLE AL 100%"
     ]
   },
   "mostrarEnReproductor": true
