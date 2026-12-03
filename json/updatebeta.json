@@ -1,8 +1,8 @@
 {
-    "version": "5.3.6",
-    "version_code": 536,
-    "min-version": "5.3.6",
-    "min-version_code": 536,
+    "version": "5.3.7",
+    "version_code": 537,
+    "min-version": "5.3.7",
+    "min-version_code": 537,
     "size": "18.9 MB",
     "force_update": false,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/apks/novaplaybeta.apk",
@@ -19,5 +19,5 @@
         "REPARADO: Se corrigió un problema que causaba el cierre de sesión en ciertas ocasiones aleatorias.",
         "REPARADO: Se solucionó un problema que permitía que el zócalo y el menú de canales se sobrepongan al abrirse este último."
     ],
-    "date": "2026-12-03T21:56:38Z"
+    "date": "2026-12-03T22:38:01.813Z"
 }
