@@ -7,17 +7,8 @@
     "force_update": false,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/apks/novaplaybeta.apk",
     "changelog": [
-        "AJUSTE: Se elimino el aviso de Dispositivo de Bajo rendimiento. Ya que se realizó varias mejoras a nivel interno de la app.",
-        "AJUSTE: Se redujo el tiempo de Aviso de vencimiento a 3 días y el tiempo de espero del aviso a 5 segundos",
-        "REPARADO: Se soluciono un problema aleatorio que causaba que cargue el sonido no asi la imagen del canal.",
-        "REPARADO: Error de Selección de Calidad en algunas canales.",
-        "AJUSTE: Se mejoró la velocidad de Conexión con la grilla de canales.",
-        "AJUSTE: Se mejoró la seguridad en la app.",
-        "REPARADO: Se corrigió un problema que causaba error en la asignación de numero de canales.",
-        "AJUSTE: Se estableció el Motor de Compatibilidad para Android 7 al 10 - El motor Moderno desde Android 11 al Actual.",
-        "AJUSTE: Se Optimizó el sistema de la app para Dispositivos de bajos recursos.",
-        "REPARADO: Se corrigió un problema que causaba el cierre de sesión en ciertas ocasiones aleatorias.",
-        "REPARADO: Se solucionó un problema que permitía que el zócalo y el menú de canales se sobrepongan al abrirse este último."
+        "REPARADO: Se corrigió un error en el Sistema EPG el cual causaba cierres inesperados en algunos dispositivos.",
+        "REPARADO: Se corrigió un error grafico que ocurría solo en TVs"
     ],
-    "date": "2026-12-03T22:38:01.813Z"
+    "date": "2026-12-06T19:36:13.590Z"
 }
