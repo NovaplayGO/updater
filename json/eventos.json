@@ -1,7 +1,7 @@
 {
-  "texto": "Estimados Usuarios informamos que los servidores entraran en mantenimiento este lunes 6 de diciembre desde las 01:00 a 01:30  durante ese lapso los servicios no estaran disponibles",
+  "texto": "Estimados Usuarios informamos que los servidores de flow nuevamente se encuentra saturados por lo que los canales se encuentra caidos nuevamente.",
   "activo": true,
-  "eventoVersion": 156,
+  "eventoVersion": 157,
   "fecha": "2026-10-21",
   "fecha-hasta": "2026-12-31",
   "desde": "01:00",
