@@ -1,12 +1,13 @@
 {
-    "version": "1.8.5",
-    "version_code": 185,
+    "version": "1.8.6",
+    "version_code": 186,
     "size": "4,9 MB",
-    "force_update": false,
+    "force_update": true,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/json/ms_aux/killerplay.apk",
     "changelog": [
-        "- Se agrego un sistema de supervivencia de canales Flow, esta característica esta en fase Alpha y puede contener errores.",
+        "- Se optimizo el sistema llaves. Sigue estando en fase de prueba.",
+        "- Se corrigió un error gráfico presente en la versión móvil",
         "- Se agregaron nuevos errores para arreglarlos más tarde :P"
     ],
-    "date": "2026-12-08T08:07:23.805Z"
+    "date": "2026-12-09T22:09:04.022Z"
 }
