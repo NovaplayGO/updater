@@ -1,13 +1,14 @@
 {
-    "version": "1.8.6",
-    "version_code": 186,
+    "version": "1.8.7",
+    "version_code": 187,
     "size": "4,9 MB",
     "force_update": true,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/json/ms_aux/killerplay.apk",
     "changelog": [
+        "- Se corrigió un error en el sistema de llaves al optimizar en la versión 1.8.6",
         "- Se optimizo el sistema llaves. Sigue estando en fase de prueba.",
         "- Se corrigió un error gráfico presente en la versión móvil",
         "- Se agregaron nuevos errores para arreglarlos más tarde :P"
     ],
-    "date": "2026-12-09T22:09:04.022Z"
+    "date": "2026-12-10T15:11:37.600Z"
 }
