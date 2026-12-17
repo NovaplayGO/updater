@@ -7,10 +7,12 @@
     "force_update": false,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/apks/novaplaybeta.apk",
     "changelog": [
+        "AJUSTE: Se realizó unos ajustes en el sistema de gestión de usuario, el cual estaba fallando aleatoriamente debido a cambios no aplicados.",
+        "ACTUALIZADO: Se actualizó el sistema Interno de Obtención de Señales externas tipo MLS o Disney. Se estará volviendo a activar esta característica via remota.",
         "REPARADO: Se corrigió la auto ubicación al salir de un canal en Dispositivos Movibles.",
         "REPARADO: Se corrigió un error en el sistema de verificación de canales.",
         "REPARADO: Se corrigió un error en el Sistema EPG el cual causaba cierres inesperados en algunos dispositivos.",
         "REPARADO: Se corrigió un error grafico que ocurría solo en TVs"
     ],
-    "date": "2026-12-16T12:44:04Z"
+    "date": "2026-12-17T09:51:49.981Z"
 }
