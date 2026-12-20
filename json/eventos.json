@@ -1,9 +1,9 @@
 {
-  "texto": "Aviso: Actualización de emergencia en breve",
+  "texto": "AVISO: Seguimos haciendo ajustes para normalizar el funcionamiento de los canales, estos son del lado del servidor por lo que no se requiere nuevamente actualizar. Solo será la versión 5.3.8",
   "activo": true,
-  "eventoVersion": 167,
+  "eventoVersion": 168,
   "fecha": "2026-10-21",
-  "fecha-hasta": "2026-12-31",
+  "fecha-hasta": "2028-12-31",
   "desde": "01:00",
   "hasta": "23:59",
   "v2": {
