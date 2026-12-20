@@ -1,10 +1,10 @@
 {
-    "version": "5.3.7",
-    "version_code": 537,
-    "min-version": "5.3.7",
-    "min-version_code": 537,
+    "version": "5.3.8",
+    "version_code": 538,
+    "min-version": "5.3.8",
+    "min-version_code": 538,
     "size": "19.0 MB",
-    "force_update": false,
+    "force_update": true,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/apks/novaplaybeta.apk",
     "changelog": [
         "ESTE SERÁ NUESTRA ULTIMA ACTUALIZACIÓN DEL AÑO",
@@ -18,5 +18,5 @@
         "REPARADO: Se corrigió un error en el Sistema EPG el cual causaba cierres inesperados en algunos dispositivos.",
         "REPARADO: Se corrigió un error grafico que ocurría solo en TVs"
     ],
-    "date": "2026-12-20T10:13:23Z"
+    "date": "2026-12-20T10:16:51.634Z"
 }
