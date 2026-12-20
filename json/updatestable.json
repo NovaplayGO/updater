@@ -1,10 +1,10 @@
 {
-    "version": "5.3.8",
-    "version_code": 538,
-    "min-version": "5.3.8",
-    "min-version_code": 538,
+    "version": "5.3.6",
+    "version_code": 536,
+    "min-version": "5.3.6",
+    "min-version_code": 536,
     "size": "19.0 MB",
-    "force_update": true,
+    "force_update": false,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/apks/novaplay.apk",
     "texto": "Actualización de Emergencia",
     "changelog": [
@@ -19,5 +19,5 @@
         "REPARADO: Se corrigió un error en el Sistema EPG el cual causaba cierres inesperados en algunos dispositivos.",
         "REPARADO: Se corrigió un error grafico que ocurría solo en TVs"
     ],
-    "date": "2026-12-20T13:09:28Z"
+    "date": "2026-12-20T13:10:41.229Z"
 }
