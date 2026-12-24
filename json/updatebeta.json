@@ -7,16 +7,7 @@
     "force_update": true,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/apks/novaplaybeta.apk",
     "changelog": [
-        "ESTE SERÁ NUESTRA ULTIMA ACTUALIZACIÓN DEL AÑO",
-        "-------------------------------------------------",
-        "REPARADO: Nuevo Sistema de FLOW. (CAMBIOS DE EMERGENCIA PARA HACER FUNCIONAR LOS CANALES DE NUEVO)",
-        "NUEVO: Ahora la app puede reproducir canales de Youtube, Twitch (Obs. Si los canales no transmiten se muestra aviso de Transmisión no Disponible)",
-        "AJUSTE: Se realizó unos ajustes en el sistema de gestión de usuario, el cual estaba fallando aleatoriamente debido a cambios no aplicados.",
-        "ACTUALIZADO: Se actualizó el sistema Interno de Obtención de Señales externas tipo MLS o Disney. Se estará volviendo a activar esta característica via remota.",
-        "REPARADO: Se corrigió la auto ubicación al salir de un canal en Dispositivos Movibles.",
-        "REPARADO: Se corrigió un error en el sistema de verificación de canales.",
-        "REPARADO: Se corrigió un error en el Sistema EPG el cual causaba cierres inesperados en algunos dispositivos.",
-        "REPARADO: Se corrigió un error grafico que ocurría solo en TVs"
+        "AJUSTES: Correcciones Varias"
     ],
-    "date": "2026-12-22T09:13:39Z"
+    "date": "2026-12-24T02:38:14.560Z"
 }
