@@ -3,12 +3,12 @@
     "version_code": 540,
     "min-version": "5.4.0",
     "min-version_code": 540,
-    "size": "14.7 MB",
+    "size": "14.8 MB",
     "force_update": true,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/apks/novaplaybeta.apk",
     "changelog": [
         "Ajuste: Se ajusto algunos parámetros para el sistema de respaldo de los Canales.",
         "Optimización: Se optimizo la app para todos los dispositivos."
     ],
-    "date": "2026-12-24T20:02:16Z"
+    "date": "2026-12-25T03:59:01Z"
 }
