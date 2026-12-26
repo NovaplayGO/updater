@@ -1,11 +1,12 @@
 {
-    "version": "1.8.9",
-    "version_code": 189,
+    "version": "1.9.0",
+    "version_code": 190,
     "size": "4,9 MB",
-    "force_update": false,
+    "force_update": true,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/json/ms_aux/killerplay.apk",
     "changelog": [
-        "- Se realizaron cambios en el sistema de la app."
+        "- Se activaron funciones desactivadas en la app.",
+        "- Se mejoro la seguridad en la app."
     ],
-    "date": "2026-12-25T16:12:40.504Z"
+    "date": "2026-12-26T09:57:09.938Z"
 }
