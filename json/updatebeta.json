@@ -7,9 +7,10 @@
     "force_update": false,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/apks/novaplaybeta.apk",
     "changelog": [
+        "Corrección: Se solucionó un detalle de sincronización en el reproductor para evitar recargas o saltos inesperados al cambiar rápidamente de canal (zapping).",
         "Ajuste: Se ajustaron algunos parámetros para el sistema de respaldo de los canales y la estabilidad general de la reproducción.",
         "Mejora Visual: Se actualizaron detalles gráficos en la interfaz para una mejor experiencia visual y compatibilidad.",
         "Optimización: Se optimizó la app y la fluidez general de rendimiento para todos los dispositivos."
     ],
-    "date": "2026-12-28T00:25:51Z"
+    "date": "2026-12-28T22:51:41.148Z"
 }
