@@ -7,10 +7,12 @@
     "force_update": false,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/apks/novaplaybeta.apk",
     "changelog": [
+        "Novedad: Se incorporó la nueva sección Nova Cinema con catálogo de películas, series, historial y búsqueda mejorada.",
+        "Navegación: Se optimizó el control remoto en TV con un resaltado celeste de enfoque en todo el catálogo.",
         "Corrección: Se solucionó un detalle de sincronización en el reproductor para evitar recargas o saltos inesperados al cambiar rápidamente de canal (zapping).",
         "Ajuste: Se ajustaron algunos parámetros para el sistema de respaldo de los canales y la estabilidad general de la reproducción.",
         "Mejora Visual: Se actualizaron detalles gráficos en la interfaz para una mejor experiencia visual y compatibilidad.",
         "Optimización: Se optimizó la app y la fluidez general de rendimiento para todos los dispositivos."
     ],
-    "date": "2026-12-31T23:29:02Z"
+    "date": "2027-01-01T15:01:51.142Z"
 }
