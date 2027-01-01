@@ -8,9 +8,6 @@
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/apks/novaplay.apk",
     "texto": "Actualización de Emergencia",
     "changelog": [
-        "ESTE SERÁ NUESTRA ULTIMA ACTUALIZACIÓN DEL AÑO",
-        "Esto lo dije en la version 5.3.8 --- Bueno ahora si. Personal esta un poco restringido pero se pudo de nuevo",
-        "-------------------------------------------------",
         "REPARADO: Nuevo Sistema de FLOW. (CAMBIOS DE EMERGENCIA PARA HACER FUNCIONAR LOS CANALES DE NUEVO)",
         "NUEVO: Ahora la app puede reproducir canales de Youtube, Twitch (Obs. Si los canales no transmiten se muestra aviso de Transmisión no Disponible)",
         "AJUSTE: Se realizó unos ajustes en el sistema de gestión de usuario, el cual estaba fallando aleatoriamente debido a cambios no aplicados.",
@@ -20,5 +17,5 @@
         "REPARADO: Se corrigió un error en el Sistema EPG el cual causaba cierres inesperados en algunos dispositivos.",
         "REPARADO: Se corrigió un error grafico que ocurría solo en TVs"
     ],
-    "date": "2026-12-29T22:50:09Z"
+    "date": "2027-01-01T14:59:18.109Z"
 }
