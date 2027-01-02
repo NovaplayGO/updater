@@ -1,18 +1,21 @@
 {
-    "version": "5.5.1",
-    "version_code": 551,
-    "min-version": "5.5.1",
-    "min-version_code": 551,
+    "version": "5.5.2",
+    "version_code": 552,
+    "min-version": "5.5.2",
+    "min-version_code": 552,
     "size": "20.5 MB",
     "force_update": false,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/apks/novaplaybeta.apk",
     "changelog": [
         "Novedad: Se incorporó la nueva sección Nova Cinema con catálogo de películas, series, historial y búsqueda mejorada.",
         "Navegación: Se optimizó el control remoto en TV con un resaltado celeste de enfoque en todo el catálogo.",
+        "Gestión: Se añadió la ventana \"Dispositivos Enlazados\" en la sección de cuenta para administrar y desvincular equipos vinculados de forma segura (con el dispositivo actual siempre primero).",
+        "Historial: Se incorporó un botón de limpieza con icono de basurero en la sección de historial de vistas con soporte completo de enfoque en TV.",
         "Corrección: Se solucionó un detalle de sincronización en el reproductor para evitar recargas o saltos inesperados al cambiar rápidamente de canal (zapping).",
         "Ajuste: Se ajustaron algunos parámetros para el sistema de respaldo de los canales y la estabilidad general de la reproducción.",
         "Mejora Visual: Se actualizaron detalles gráficos en la interfaz para una mejor experiencia visual y compatibilidad.",
+        "Seguridad: Se blindó la configuración de red y certificados en compilaciones de producción frente a herramientas de intercepción.",
         "Optimización: Se optimizó la app y la fluidez general de rendimiento para todos los dispositivos."
     ],
-    "date": "2027-01-02T14:33:11Z"
+    "date": "2027-01-02T14:37:18.616Z"
 }
