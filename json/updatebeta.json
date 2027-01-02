@@ -1,8 +1,8 @@
 {
-    "version": "5.4.1",
-    "version_code": 541,
-    "min-version": "5.4.1",
-    "min-version_code": 541,
+    "version": "5.5.1",
+    "version_code": 551,
+    "min-version": "5.5.1",
+    "min-version_code": 551,
     "size": "20.5 MB",
     "force_update": false,
     "apk_url": "https://github.com/NovaplayGO/updater/raw/main/apks/novaplaybeta.apk",
@@ -14,5 +14,5 @@
         "Mejora Visual: Se actualizaron detalles gráficos en la interfaz para una mejor experiencia visual y compatibilidad.",
         "Optimización: Se optimizó la app y la fluidez general de rendimiento para todos los dispositivos."
     ],
-    "date": "2027-01-02T02:03:45Z"
+    "date": "2027-01-02T03:06:44.220Z"
 }
